@@ -1,11 +1,11 @@
-# 三人麻雀用mjai開発
+# 三人麻雀用mjai
 mjaiを三人麻雀で使用できるように改造する
 ## 方針
 - 雀魂と同じルールとする
 - 四人麻雀用のロジックは消去する(コードを簡潔にするため)
 
 ## link
-- [三人麻雀用mjai開発ブランチ](https://github.com/yuugata/mjai/tree/3p)
+- [三人麻雀用mjaiブランチ](https://github.com/yuugata/mjai/tree/3p)
 
 ## TODO
 - [x] 三人打ち
