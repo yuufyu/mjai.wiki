@@ -12,6 +12,6 @@ mjaiを三人麻雀で使用できるように改造する
 - [x] 2-8萬を消去
 - [x] 抜きドラ動作(北)
 - [x] 抜きドラ役
-- [ ] 1萬の次牌を9萬にする
+- [ ] 1萬の次牌を9萬にする(https://github.com/yuugata/mjai/blob/3p/lib/mjai/pai.rb#L150)
 - [ ] 点数計算(ツモ損など)
 - [ ] 抜きドラ後のツモを嶺上判定させる(https://github.com/yuugata/mjai/blob/master/lib/mjai/player.rb#L116)
