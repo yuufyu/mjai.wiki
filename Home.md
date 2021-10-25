@@ -13,5 +13,5 @@ mjaiを三人麻雀で使用できるように改造する
 - [x] 抜きドラ動作(北)
 - [x] 抜きドラ役
 - [ ] 1萬の次牌を9萬にする(https://github.com/yuugata/mjai/blob/3p/lib/mjai/pai.rb#L150)
-- [ ] 点数計算(ツモアガリしたとき、和了者の点数が4人麻雀と同じ点数加算される)
+- [ ] 点数計算(現状、ツモアガリしたときに和了者の点数が4人麻雀と同じ点数加算されてしまう)
 - [ ] 抜きドラ後のツモを嶺上判定させる(https://github.com/yuugata/mjai/blob/master/lib/mjai/player.rb#L116)
