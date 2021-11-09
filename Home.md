@@ -23,5 +23,5 @@ mjaiを三人麻雀で使用できるように改造する。
 1. [critter-mj/akochan_ui](https://github.com/critter-mj/akochan_ui)
 1. [critter-mj/Mahjong_Supervised_Learning](https://github.com/critter-mj/Mahjong_Supervised_Learning)
 1. [Equim-chan/akochan-reviewer](https://github.com/Equim-chan/akochan-reviewer)
-1. []()
-1. []()
+1. [MahjongRepository/mahjong](https://github.com/MahjongRepository/mahjong)
+1. [Cryolite/kanachan](https://github.com/Cryolite/kanachan)
