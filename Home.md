@@ -17,6 +17,8 @@ mjaiを三人麻雀で使用できるように改造する。
 - [ ] 抜きドラ後のツモを嶺上判定させる(https://github.com/yuugata/mjai/blob/master/lib/mjai/player.rb#L116)
 
 ## Reference
+1. [Suphx: Mastering Mahjong with Deep Reinforcement Learning](https://arxiv.org/abs/2003.13590)
+1. [Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong](https://arxiv.org/abs/1904.07491)
 1. [gimite/mjai](https://github.com/gimite/mjai)
 1. [gimite/mjai-manue](https://github.com/gimite/mjai-manue)
 1. [critter-mj/akochan](https://github.com/critter-mj/akochan)
